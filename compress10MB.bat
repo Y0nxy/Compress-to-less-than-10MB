@@ -140,5 +140,6 @@ if %actual_size_mb% GEQ 10 (
 )
 
 echo ========================================
+start "" "%outputDir%"
 
 pause
